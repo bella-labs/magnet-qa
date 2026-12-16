@@ -1,0 +1,11 @@
+lab_name,country,serial_code,magnet_type,test_date,temp_k,max_current_a,quench_detected,status
+CERN_SM18,Switzerland,MAG-001,Dipole,2026-11-10,1.9,11850.0,0,PASS
+CERN_SM18,Switzerland,MAG-001,Dipole,2026-11-18,1.9,12100.5,1,FAIL
+CERN_SM18,Switzerland,MAG-002,Quadrupole,2026-11-22,1.9,11600.0,0,PASS
+Fermilab,USA,MAG-101,Dipole,2026-11-12,2.0,11780.0,0,PASS
+Fermilab,USA,MAG-102,Dipole,2026-11-25,4.2,10200.0,1,FAIL
+KEK,Japan,MAG-201,Quadrupole,2026-11-15,1.9,11900.0,0,PASS
+KEK,Japan,MAG-202,Dipole,2026-11-28,1.9,11950.0,0,PASS
+KEK,Japan,MAG-201,Quadrupole,2026-12-01,2.1,11500.0,1,FAIL
+Fermilab,USA,MAG-BAD-1,Dipole,2026-12-02,-1.5,11000.0,0,PASS
+CERN_SM18,Switzerland,,Dipole,2026-12-03,1.9,11500.0,0,MAYBE
